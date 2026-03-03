@@ -1,0 +1,23 @@
+body{
+background-color:#111;
+color:white;
+text-align:center;
+font-family:arial;
+}
+
+.container{
+  margin-top:50px;
+}
+
+button{
+  padding:10px 20px;
+  background-color:hotpink;
+  border:none;
+  border-radius:8px;
+  curdor:pointer;
+  font-weigth:bold;
+}
+
+button:hover{
+  backgroun-color:deeppink;
+}
